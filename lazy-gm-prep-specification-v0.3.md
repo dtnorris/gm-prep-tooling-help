@@ -270,9 +270,10 @@ When preparing a published adventure:
 1. **The source adventure is authoritative.**
 2. Preserve important facts, relationships, locations, motivations, constraints, and consequences established by the source.
 3. Use source page references when they materially help the GM find information during play.
-4. Do not silently convert invented prep material into source fact.
-5. Clearly distinguish meaningful additions, extrapolations, substitutions, or proposed changes from material established by the source.
-6. Customize the adventure for the table without unnecessarily rewriting material the publication has already prepared effectively.
+4. When a prepared lead points to a location or encounter described elsewhere, put the destination and its printed page beside the lead, using words the players know. Give the first observable detail or identify the exact arrival passage. If the source leaves the connection unresolved, flag the gap.
+5. Do not silently convert invented prep material into source fact.
+6. Clearly distinguish meaningful additions, extrapolations, substitutions, or proposed changes from material established by the source.
+7. Customize the adventure for the table without unnecessarily rewriting material the publication has already prepared effectively.
 
 The objective is to **focus and operationalize the source**, not reproduce it.
 
